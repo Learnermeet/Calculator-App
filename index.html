@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apple Style Calculator</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="calculator">
+    <div class="top-bar">
+        <button id="themeToggle">🌙</button>
+    </div>
+  <!-- History -->
+    <div class="history-container">
+      <button id="historyBtn">🕘</button>
+      <div id="historyList" class="history hidden">
+        <div class="history-header">
+          <span>History</span>
+          <button id="clearHistory">🗑️</button>
+        </div>
+        <div id="historyItems"></div>
+      </div>
+    </div>
+
+    <div class="expression" id="expression"></div>
+    
+    <div class="display" id="display">0</div>
+
+    <div class="buttons">
+        <button class="btn gray" data-action="clear">AC</button>
+        <button class="btn gray" data-action="sign">±</button>
+        <button class="btn gray" data-action="percent">%</button>
+        <button class="btn orange" data-action="operator">÷</button>
+
+        <button class="btn dark">7</button>
+        <button class="btn dark">8</button>
+        <button class="btn dark">9</button>
+        <button class="btn orange" data-action="operator">×</button>
+
+        <button class="btn dark">4</button>
+        <button class="btn dark">5</button>
+        <button class="btn dark">6</button>
+        <button class="btn orange" data-action="operator">−</button>
+
+        <button class="btn dark">1</button>
+        <button class="btn dark">2</button>
+        <button class="btn dark">3</button>
+        <button class="btn orange" data-action="operator">+</button>
+
+        <button class="btn dark zero">0</button>
+        <button class="btn dark">.</button>
+        <button class="btn orange" data-action="equals">=</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
