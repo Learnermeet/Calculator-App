@@ -51,4 +51,4 @@ This project recreates the look and feel of the Apple Calculator while adding mo
 Suggestions and contributions are welcome.
 Feel free to open an issue or submit a pull request.
 
-Happy Coding! 🚀
+## Happy Coding! 🚀
